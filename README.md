@@ -1,6 +1,6 @@
 # 🏰 Royal Villa API
 
-A production-ready **RESTful API** built with **ASP.NET Core 9** following clean architecture principles. The system manages villa listings and their amenities, with advanced authentication, file handling, smart data querying, and a full MVC client.
+A production-ready **RESTful API** built with **ASP.NET Core 9** following N-Tier architecture principles. The system manages villa listings and their amenities, with advanced authentication, file handling, smart data querying, and a full MVC client.
 
 ---
 
